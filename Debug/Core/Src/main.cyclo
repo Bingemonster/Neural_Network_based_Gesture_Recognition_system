@@ -1,0 +1,14 @@
+../Core/Src/main.c:126:6:UART_Print	1
+../Core/Src/main.c:131:6:RTC_Get_Timestamp	1
+../Core/Src/main.c:149:6:MPU6050_Init	1
+../Core/Src/main.c:170:6:MPU6050_Read_Accel	1
+../Core/Src/main.c:191:5:main	2
+../Core/Src/main.c:310:6:SystemClock_Config	4
+../Core/Src/main.c:367:13:MX_I2C1_Init	2
+../Core/Src/main.c:401:13:MX_RTC_Init	5
+../Core/Src/main.c:469:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:502:13:MX_GPIO_Init	1
+../Core/Src/main.c:564:6:MPU6050_fun	2
+../Core/Src/main.c:597:6:NN_Model_Fun	3
+../Core/Src/main.c:629:6:display_fun	7
+../Core/Src/main.c:685:6:Error_Handler	1
